@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.164HG2.2.C
+part_number: O.164HG2.2.C
+description: 800G Finned-Top OSFP112 2x FR4 with dual CDR, 2 km, 1272-1332 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP112
+attribute_data:
+  form_factor: OSFP112
+  media: SMF
+  phy: 800G 2x FR4
+  data_rate: 800G
+  reach: 2000.0
+  connector_type: 2x LC-Duplex/PC
+comments: '[Flexoptix O.164HG2.2.C product page](https://www.flexoptix.net/en/o-164hg2-2-c.html)'
+interfaces:
+  - name: '{module}'
+    type: other

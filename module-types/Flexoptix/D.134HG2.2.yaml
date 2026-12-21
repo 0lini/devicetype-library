@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.134HG2.2
+part_number: D.134HG2.2
+description: 800G QSFP-DD800 2x DR4+ with dual CDR, 2 km, 8x 1311 nm, MTP/MPO-8/12 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD800
+attribute_data:
+  form_factor: QSFP-DD800
+  media: SMF
+  phy: 800G 2x DR4+
+  data_rate: 800G
+  reach: 2000.0
+  connector_type: 2x MPO-12/APC
+comments: '[Flexoptix D.134HG2.2 product page](https://www.flexoptix.net/en/d-134hg2-2.html)'
+interfaces:
+  - name: '{module}'
+    type: other

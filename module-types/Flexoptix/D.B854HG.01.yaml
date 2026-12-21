@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.B854HG.01
+part_number: D.B854HG.01
+description: 400G QSFP-DD BiDi SR4.2 with dual CDR, 100 m, 8x 850 / 910 nm, MTP/MPO-8/12, Multimode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD
+attribute_data:
+  form_factor: QSFP-DD
+  media: MMF
+  phy: 400GBASE-SR4.2
+  data_rate: 400G
+  reach: 100.0
+  connector_type: MPO-12/PC
+comments: '[Flexoptix D.B854HG.01 product page](https://www.flexoptix.net/en/d-b854hg-01.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-sr4_2

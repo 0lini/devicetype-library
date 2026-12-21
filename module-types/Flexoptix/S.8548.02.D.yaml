@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.8548.02.D
+part_number: S.8548.02.D
+description: 4G Fibre Channel SFP, 380 m, 850 nm, DDM, LC-Duplex, Multimode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: MMF
+  phy: 4G FC SW
+  data_rate: 4G
+  reach: 380.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.8548.02.D product page](https://www.flexoptix.net/en/s-8548-02-d.html)'
+interfaces:
+  - name: '{module}'
+    type: 4gfc-sfp

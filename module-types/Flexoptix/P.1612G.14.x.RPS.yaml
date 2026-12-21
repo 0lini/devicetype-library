@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1612G.14.x.RPS
+part_number: P.1612G.14.x.RPS
+description: 12G UHD SDI Video SFP+ CWDM with dual CDR, ~40 km / 14 dB, 1270 nm - 1610 nm, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: CWDM 12G UHD SDI
+  data_rate: 12G
+  reach: 40000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1612G.14.x.RPS product page](https://www.flexoptix.net/en/p-1612g-14-x-rps.html)'
+interfaces:
+  - name: '{module}'
+    type: other

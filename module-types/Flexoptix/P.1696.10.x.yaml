@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1696.10.x
+part_number: P.1696.10.x
+description: 10G SFP+ CWDM LR, ~10 km / 10 dB, 1270 nm - 1610 nm, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: 10G CWDM LR
+  data_rate: 10G
+  reach: 10000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1696.10.x product page](https://www.flexoptix.net/en/p-1696-10-x.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-sfpp

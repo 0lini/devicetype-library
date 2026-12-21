@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.85S50G.01
+part_number: P.85S50G.01
+description: 50G SFP56 SR with dual CDR, 100 m, 850 nm, LC-Duplex, Multimode
+profile: Transceiver
+module_bay_types:
+  - SFP56
+attribute_data:
+  form_factor: SFP56
+  media: MMF
+  phy: 50GBASE-SR
+  data_rate: 50G
+  reach: 100.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.85S50G.01 product page](https://www.flexoptix.net/en/p-85s50g-01.html)'
+interfaces:
+  - name: '{module}'
+    type: 50gbase-sr

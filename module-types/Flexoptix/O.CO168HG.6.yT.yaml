@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.CO168HG.6.yT
+part_number: O.CO168HG.6.yT
+description: 800G Closed-Top OSFP112 Multirate High-power Coherent Tunable DWDM with FEC ZR with dual CDR, 120 km, C-Band, Tx -1dBm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP112
+attribute_data:
+  form_factor: OSFP112
+  media: SMF
+  phy: 800G ZR
+  data_rate: 800G
+  reach: 120000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix O.CO168HG.6.yT product page](https://www.flexoptix.net/en/o-co168hg-6-yt.html)'
+interfaces:
+  - name: '{module}'
+    type: other

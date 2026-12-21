@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1596.A.R
+part_number: P.1596.A.R
+description: 10G SFP+ ZR+ with dual CDR, 100 km, 1550 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: 10G ZR+
+  data_rate: 10G
+  reach: 100000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1596.A.R product page](https://www.flexoptix.net/en/p-1596-a-r.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-sfpp

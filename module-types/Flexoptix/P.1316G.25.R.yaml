@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1316G.25.R
+part_number: P.1316G.25.R
+description: 16G Fibre Channel SFP+ with dual CDR, 25 km, 1310 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: 16G FC LW
+  data_rate: 16G
+  reach: 25000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1316G.25.R product page](https://www.flexoptix.net/en/p-1316g-25-r.html)'
+interfaces:
+  - name: '{module}'
+    type: 16gfc-sfpp

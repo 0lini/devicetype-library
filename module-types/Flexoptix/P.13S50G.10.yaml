@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.13S50G.10
+part_number: P.13S50G.10
+description: 50G SFP56 LR with dual CDR, 10 km, 1311 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP56
+attribute_data:
+  form_factor: SFP56
+  media: SMF
+  phy: 50GBASE-LR
+  data_rate: 50G
+  reach: 10000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.13S50G.10 product page](https://www.flexoptix.net/en/p-13s50g-10.html)'
+interfaces:
+  - name: '{module}'
+    type: 50gbase-lr

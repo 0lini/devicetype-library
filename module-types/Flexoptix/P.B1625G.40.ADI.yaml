@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.B1625G.40.ADI
+part_number: P.B1625G.40.ADI
+description: 25G SFP28 BiDi ER Industrial with dual CDR, 40 km, TX 1270 / RX 1310 nm, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP28
+attribute_data:
+  form_factor: SFP28
+  media: SMF
+  phy: 25G BiDi ER
+  data_rate: 25G
+  reach: 40000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix P.B1625G.40.ADI product page](https://www.flexoptix.net/en/p-b1625g-40-adi.html)'
+interfaces:
+  - name: '{module}'
+    type: 25gbase-x-sfp28

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.161HG2.10
+part_number: D.161HG2.10
+description: 200G QSFP-DD 2x LR4 with dual CDR, 10 km, 1296-1309 nm, CS-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD
+attribute_data:
+  form_factor: QSFP-DD
+  media: SMF
+  phy: 200G 2x LR4
+  data_rate: 200G
+  reach: 10000.0
+  connector_type: 2x CS-Duplex/UPC
+comments: '[Flexoptix D.161HG2.10 product page](https://www.flexoptix.net/en/d-161hg2-10.html)'
+interfaces:
+  - name: '{module}'
+    type: 200gbase-x-qsfpdd

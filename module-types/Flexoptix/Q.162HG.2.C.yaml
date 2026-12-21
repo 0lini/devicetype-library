@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.162HG.2.C
+part_number: Q.162HG.2.C
+description: 200G QSFP56 FR4 with dual CDR, 2 km, 1271-1331 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP56
+attribute_data:
+  form_factor: QSFP56
+  media: SMF
+  phy: 200GBASE-FR4
+  data_rate: 200G
+  reach: 2000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix Q.162HG.2.C product page](https://www.flexoptix.net/en/q-162hg-2-c.html)'
+interfaces:
+  - name: '{module}'
+    type: 200gbase-fr4

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: X.1696.23.yy.I
+part_number: X.1696.23.yy.I
+description: 10G XFP, 100 GHz Grid - C-Band DWDM ZR with dual CDR Extended, 80 km / 23 dB, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - XFP
+attribute_data:
+  form_factor: XFP
+  media: SMF
+  phy: 10G DWDM ZR
+  data_rate: 10G
+  reach: 80000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix X.1696.23.yy.I product page](https://www.flexoptix.net/en/x-1696-23-yy-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-xfp

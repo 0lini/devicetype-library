@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: X.1696.23.x
+part_number: X.1696.23.x
+description: 10G XFP CWDM ZR with dual CDR, ~60 km / 23 dB, 1270 nm - 1610 nm, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - XFP
+attribute_data:
+  form_factor: XFP
+  media: SMF
+  phy: 10G CWDM ZR
+  data_rate: 10G
+  reach: 70000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix X.1696.23.x product page](https://www.flexoptix.net/en/x-1696-23-x.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-xfp

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: X.1696.14.x.I
+part_number: X.1696.14.x.I
+description: 10G XFP CWDM ER with dual CDR Industrial, ~30 km / 14 dB, 1470 nm - 1610 nm, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - XFP
+attribute_data:
+  form_factor: XFP
+  media: SMF
+  phy: 10G CWDM ER
+  data_rate: 10G
+  reach: 40000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix X.1696.14.x.I product page](https://www.flexoptix.net/en/x-1696-14-x-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-xfp

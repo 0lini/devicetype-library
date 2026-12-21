@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.134HG.C.10
+part_number: O.134HG.C.10
+description: 400G Closed-Top OSFP PLR4 with dual CDR, 10 km, 4x 1311 nm, MTP/MPO-8/12 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP
+attribute_data:
+  form_factor: OSFP
+  media: SMF
+  phy: 400G PLR4
+  data_rate: 400G
+  reach: 10000.0
+  connector_type: MPO-12/APC
+comments: '[Flexoptix O.134HG.C.10 product page](https://www.flexoptix.net/en/o-134hg-c-10.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-x-osfp

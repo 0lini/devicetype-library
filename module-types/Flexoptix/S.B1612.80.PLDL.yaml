@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1612.80.PLDL
+part_number: S.B1612.80.PLDL
+description: 1G SFP BiDi ZX, 80 km, TX 1570 / RX 1490 nm, DDM, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1G BiDi ZX
+  data_rate: 1G
+  reach: 80000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1612.80.PLDL product page](https://www.flexoptix.net/en/s-b1612-80-pldl.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

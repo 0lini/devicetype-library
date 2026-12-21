@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.B858HG.005.P
+part_number: D.B858HG.005.P
+description: 800G QSFP-DD800 BiDi VR4.2 with dual CDR, 50 m, 8x 850 / 910 nm, MTP/MPO-8/12 APC, Multimode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD800
+attribute_data:
+  form_factor: QSFP-DD800
+  media: MMF
+  phy: 800G BiDi VR4.2
+  data_rate: 800G
+  reach: 50.0
+  connector_type: MPO-12/APC
+comments: '[Flexoptix D.B858HG.005.P product page](https://www.flexoptix.net/en/d-b858hg-005-p.html)'
+interfaces:
+  - name: '{module}'
+    type: other

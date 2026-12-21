@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1612.25.xDI
+part_number: S.1612.25.xDI
+description: 1G SFP CWDM ZX Extended, ~80 km / 24 dB, 1270 nm - 1610 nm, DDM, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1000BASE-CWDM
+  data_rate: 1G
+  reach: 80000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1612.25.xDI product page](https://www.flexoptix.net/en/s-1612-25-xdi.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-cwdm

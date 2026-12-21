@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.L138HG.05
+part_number: O.L138HG.05
+description: 800G Finned-Top OSFP112 DR8 LPO with dual CDR, 500 m, 8x 1311 nm, MTP/MPO-16, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP112
+attribute_data:
+  form_factor: OSFP112
+  media: SMF
+  phy: 800G DR8 LPO
+  data_rate: 800G
+  reach: 500.0
+  connector_type: MPO-16/PC
+comments: '[Flexoptix O.L138HG.05 product page](https://www.flexoptix.net/en/o-l138hg-05.html)'
+interfaces:
+  - name: '{module}'
+    type: other

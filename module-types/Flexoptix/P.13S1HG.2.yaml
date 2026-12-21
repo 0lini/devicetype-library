@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.13S1HG.2
+part_number: P.13S1HG.2
+description: 100G SFP-DD FR, 2 km, 1311 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP-DD
+attribute_data:
+  form_factor: SFP-DD
+  media: SMF
+  phy: 100GBASE-FR1
+  data_rate: 100G
+  reach: 2000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.13S1HG.2 product page](https://www.flexoptix.net/en/p-13s1hg-2.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-fr1

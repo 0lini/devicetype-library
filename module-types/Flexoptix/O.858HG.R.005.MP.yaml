@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.858HG.R.005.MP
+part_number: O.858HG.R.005.MP
+description: 800G Flat-Top OSFP112 VR8 with dual CDR, 50 m, 8x 850 nm, MTP/MPO-16 APC, Multimode
+profile: Transceiver
+module_bay_types:
+  - OSFP112
+attribute_data:
+  form_factor: OSFP112
+  media: MMF
+  phy: 800GBASE-VR8
+  data_rate: 800G
+  reach: 50.0
+  connector_type: MPO-16/APC
+comments: '[Flexoptix O.858HG.R.005.MP product page](https://www.flexoptix.net/en/o-858hg-r-005-mp.html)'
+interfaces:
+  - name: '{module}'
+    type: 800gbase-vr8

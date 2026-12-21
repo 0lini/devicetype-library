@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.164HG.40.E
+part_number: D.164HG.40.E
+description: 400G QSFP-DD ER4 with dual CDR, 40 km, 1305-1311 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD
+attribute_data:
+  form_factor: QSFP-DD
+  media: SMF
+  phy: 400G ER4
+  data_rate: 400G
+  reach: 40000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix D.164HG.40.E product page](https://www.flexoptix.net/en/d-164hg-40-e.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-x-qsfpdd

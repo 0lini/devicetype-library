@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1503.10.LG
+part_number: S.B1503.10.LG
+description: 100M SFP BiDi LX SGMII, 10 km, TX 1550 / RX 1310 nm, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 100M BiDi LX SGMII
+  data_rate: 100M
+  reach: 10000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1503.10.LG product page](https://www.flexoptix.net/en/s-b1503-10-lg.html)'
+interfaces:
+  - name: '{module}'
+    type: 100base-x-sfp

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1512.03.DIL
+part_number: S.B1512.03.DIL
+description: 1G SFP BiDi LX Industrial, 3 km, TX 1550 / RX 1310 nm, DDM, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1G BiDi LX
+  data_rate: 1G
+  reach: 3000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1512.03.DIL product page](https://www.flexoptix.net/en/s-b1512-03-dil.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

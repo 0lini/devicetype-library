@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.1640G.80.L
+part_number: Q.1640G.80.L
+description: 40G QSFP+ ZR4, 80 km, 1296-1309 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP+
+attribute_data:
+  form_factor: QSFP+
+  media: SMF
+  phy: 40G ZR4
+  data_rate: 40G
+  reach: 80000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix Q.1640G.80.L product page](https://www.flexoptix.net/en/q-1640g-80-l.html)'
+interfaces:
+  - name: '{module}'
+    type: 40gbase-x-qsfpp

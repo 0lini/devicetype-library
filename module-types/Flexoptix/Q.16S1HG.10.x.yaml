@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.16S1HG.10.x
+part_number: Q.16S1HG.10.x
+description: 100G QSFP28 CWDM LR with dual CDR and FEC, ~10 km / 6.3 dB, 1270 nm - 1330 nm, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 100G CWDM LR
+  data_rate: 100G
+  reach: 10000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix Q.16S1HG.10.x product page](https://www.flexoptix.net/en/q-16s1hg-10-x.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

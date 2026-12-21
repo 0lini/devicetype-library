@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1303.2M.G
+part_number: S.1303.2M.G
+description: 100M SFP FX SGMII, 2 km, 1310 nm, LC-Duplex, Multimode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: MMF
+  phy: 100M FX SGMII
+  data_rate: 100M
+  reach: 2000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1303.2M.G product page](https://www.flexoptix.net/en/s-1303-2m-g.html)'
+interfaces:
+  - name: '{module}'
+    type: 100base-fx

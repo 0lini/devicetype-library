@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1630.28.xD
+part_number: S.1630.28.xD
+description: 3G SDI Video SFP CWDM, ~80 km / 28 dB, 1270 nm - 1610 nm, DDM, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: CWDM 3G SDI
+  data_rate: 3G
+  reach: 80000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1630.28.xD product page](https://www.flexoptix.net/en/s-1630-28-xd.html)'
+interfaces:
+  - name: '{module}'
+    type: other

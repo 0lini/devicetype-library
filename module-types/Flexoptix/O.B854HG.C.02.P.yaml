@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.B854HG.C.02.P
+part_number: O.B854HG.C.02.P
+description: 400G Closed-Top OSFP SR4.2 with dual CDR, 100 m, 850-910 nm, MTP/MPO-8/12, Multimode
+profile: Transceiver
+module_bay_types:
+  - OSFP
+attribute_data:
+  form_factor: OSFP
+  media: MMF
+  phy: 400GBASE-SR4.2
+  data_rate: 400G
+  reach: 100.0
+  connector_type: MPO-12/PC
+comments: '[Flexoptix O.B854HG.C.02.P product page](https://www.flexoptix.net/en/o-b854hg-c-02-p.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-sr4_2

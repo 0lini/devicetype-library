@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1612.10.LCDIL
+part_number: S.B1612.10.LCDIL
+description: 1G SFP BiDi LX Industrial, 10 km, TX 1490 / RX 1310 nm, DDM, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1000BASE-BX10-D
+  data_rate: 1G
+  reach: 10000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1612.10.LCDIL product page](https://www.flexoptix.net/en/s-b1612-10-lcdil.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-bx10-d

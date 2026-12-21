@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1303.40.DI
+part_number: S.1303.40.DI
+description: 100M SFP EX Industrial, 40 km, 1310 nm, DDM, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 100M EX
+  data_rate: 100M
+  reach: 40000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1303.40.DI product page](https://www.flexoptix.net/en/s-1303-40-di.html)'
+interfaces:
+  - name: '{module}'
+    type: 100base-x-sfp

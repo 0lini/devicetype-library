@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1512.B.D
+part_number: S.1512.B.D
+description: 1G SFP ZX+, 120 km, 1550 nm, DDM, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1G ZX+
+  data_rate: 1G
+  reach: 120000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1512.B.D product page](https://www.flexoptix.net/en/s-1512-b-d.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

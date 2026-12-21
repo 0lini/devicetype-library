@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1625G.19.yy.I
+part_number: P.1625G.19.yy.I
+description: 25G SFP28, 100 GHz Grid - C-Band DWDM LR with dual CDR Industrial, 10 km / 19.5 dB, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP28
+attribute_data:
+  form_factor: SFP28
+  media: SMF
+  phy: 25G DWDM LR
+  data_rate: 25G
+  reach: 10000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1625G.19.yy.I product page](https://www.flexoptix.net/en/p-1625g-19-yy-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 25gbase-x-sfp28

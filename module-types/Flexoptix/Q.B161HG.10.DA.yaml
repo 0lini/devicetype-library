@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.B161HG.10.DA
+part_number: Q.B161HG.10.DA
+description: 100G QSFP28 BiDi LR with dual CDR, 10 km, TX 1331 / RX 1271 nm, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 100G BiDi LR
+  data_rate: 100G
+  reach: 10000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix Q.B161HG.10.DA product page](https://www.flexoptix.net/en/q-b161hg-10-da.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.1640G.10
+part_number: Q.1640G.10
+description: 40G QSFP+ LR4, 10 km, 1271-1331 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP+
+attribute_data:
+  form_factor: QSFP+
+  media: SMF
+  phy: 40GBASE-LR4
+  data_rate: 40G
+  reach: 10000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix Q.1640G.10 product page](https://www.flexoptix.net/en/q-1640g-10.html)'
+interfaces:
+  - name: '{module}'
+    type: 40gbase-lr4

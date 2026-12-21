@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1396.2M
+part_number: P.1396.2M
+description: 10G SFP+ LRM, 220 m, 1310 nm, LC-Duplex, Multimode
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: MMF
+  phy: 10GBASE-LRM
+  data_rate: 10G
+  reach: 220.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1396.2M product page](https://www.flexoptix.net/en/p-1396-2m.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-lrm

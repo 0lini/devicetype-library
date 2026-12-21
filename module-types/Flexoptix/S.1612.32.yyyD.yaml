@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1612.32.yyyD
+part_number: S.1612.32.yyyD
+description: 1G SFP, 50 GHz Grid - C-Band DWDM ZX+, 100 km / 32 dB, DDM, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1000BASE-DWDM
+  data_rate: 1G
+  reach: 100000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1612.32.yyyD product page](https://www.flexoptix.net/en/s-1612-32-yyyd.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-dwdm

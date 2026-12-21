@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1325G.40.I
+part_number: P.1325G.40.I
+description: 25G SFP28 ER Industrial with dual CDR, 40 km, 1310 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP28
+attribute_data:
+  form_factor: SFP28
+  media: SMF
+  phy: 25GBASE-ER
+  data_rate: 25G
+  reach: 40000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1325G.40.I product page](https://www.flexoptix.net/en/p-1325g-40-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 25gbase-er

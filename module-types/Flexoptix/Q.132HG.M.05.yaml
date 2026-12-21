@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.132HG.M.05
+part_number: Q.132HG.M.05
+description: 200G QSFP112 DR2 with dual CDR, 500 m, 2x 1311 nm, MTP/MPO-8/12 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP112
+attribute_data:
+  form_factor: QSFP112
+  media: SMF
+  phy: 200G DR2
+  data_rate: 200G
+  reach: 500.0
+  connector_type: MPO-12/APC
+comments: '[Flexoptix Q.132HG.M.05 product page](https://www.flexoptix.net/en/q-132hg-m-05.html)'
+interfaces:
+  - name: '{module}'
+    type: other

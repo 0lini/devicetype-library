@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.161HG.10.F
+part_number: Q.161HG.10.F
+description: 128G Fibre Channel QSFP28 with dual CDR, 10 km, 1296-1309 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 128G FC LW
+  data_rate: 128G
+  reach: 10000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix Q.161HG.10.F product page](https://www.flexoptix.net/en/q-161hg-10-f.html)'
+interfaces:
+  - name: '{module}'
+    type: 128gfc-qsfp28

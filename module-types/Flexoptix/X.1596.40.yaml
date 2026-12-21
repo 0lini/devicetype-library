@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: X.1596.40
+part_number: X.1596.40
+description: 10G XFP ER with dual CDR, 40 km, 1550 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - XFP
+attribute_data:
+  form_factor: XFP
+  media: SMF
+  phy: 10GBASE-ER
+  data_rate: 10G
+  reach: 40000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix X.1596.40 product page](https://www.flexoptix.net/en/x-1596-40.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-er

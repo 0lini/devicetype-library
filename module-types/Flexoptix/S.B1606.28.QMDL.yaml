@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1606.28.QMDL
+part_number: S.B1606.28.QMDL
+description: 155M SFP STM-1 BiDi, 100 km, TX 1590 / RX 1510 nm, DDM, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: BiDi STM-1
+  data_rate: 155M
+  reach: 100000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1606.28.QMDL product page](https://www.flexoptix.net/en/s-b1606-28-qmdl.html)'
+interfaces:
+  - name: '{module}'
+    type: sonet-oc3

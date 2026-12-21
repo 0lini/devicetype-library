@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.854HG.C.01.MP
+part_number: O.854HG.C.01.MP
+description: 400G Closed-Top OSFP SR8 with dual CDR, 100 m, 8x 850 nm, MTP/MPO-16 APC, Multimode
+profile: Transceiver
+module_bay_types:
+  - OSFP
+attribute_data:
+  form_factor: OSFP
+  media: MMF
+  phy: 400GBASE-SR8
+  data_rate: 400G
+  reach: 100.0
+  connector_type: MPO-16/APC
+comments: '[Flexoptix O.854HG.C.01.MP product page](https://www.flexoptix.net/en/o-854hg-c-01-mp.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-sr8

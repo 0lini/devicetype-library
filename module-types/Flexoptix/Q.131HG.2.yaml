@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.131HG.2
+part_number: Q.131HG.2
+description: 100G QSFP28 PIR4 with dual CDR, 2 km, 4x 1310 nm, MTP/MPO-8/12 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 100G PIR4
+  data_rate: 100G
+  reach: 2000.0
+  connector_type: MPO-12/APC
+comments: '[Flexoptix Q.131HG.2 product page](https://www.flexoptix.net/en/q-131hg-2.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

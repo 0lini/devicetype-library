@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.851HG.03
+part_number: Q.851HG.03
+description: 100G QSFP28 ESR4 with dual CDR, 300 m, 4x 850 nm, MTP/MPO-8/12, Multimode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: MMF
+  phy: 100G ESR4
+  data_rate: 100G
+  reach: 300.0
+  connector_type: MPO-12/PC
+comments: '[Flexoptix Q.851HG.03 product page](https://www.flexoptix.net/en/q-851hg-03.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

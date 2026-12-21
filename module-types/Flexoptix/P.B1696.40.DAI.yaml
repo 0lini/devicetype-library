@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.B1696.40.DAI
+part_number: P.B1696.40.DAI
+description: 10G SFP+ BiDi ER Industrial, 40 km, TX 1330 / RX 1270 nm, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: 10GBASE-BR-D
+  data_rate: 10G
+  reach: 40000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix P.B1696.40.DAI product page](https://www.flexoptix.net/en/p-b1696-40-dai.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-br-d

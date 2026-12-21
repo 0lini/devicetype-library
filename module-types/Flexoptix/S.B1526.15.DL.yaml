@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1526.15.DL
+part_number: S.B1526.15.DL
+description: 2.67G SFP STM-16 BiDi, 15 km, TX 1550 / RX 1310 nm, DDM, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: BiDi STM-16
+  data_rate: 2.67G
+  reach: 15000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1526.15.DL product page](https://www.flexoptix.net/en/s-b1526-15-dl.html)'
+interfaces:
+  - name: '{module}'
+    type: sonet-oc48

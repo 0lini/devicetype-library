@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1396.20.I
+part_number: P.1396.20.I
+description: 10G SFP+ LR Industrial, 20 km, 1310 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: 10GBASE-LR
+  data_rate: 10G
+  reach: 20000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1396.20.I product page](https://www.flexoptix.net/en/p-1396-20-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-lr

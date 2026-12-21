@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.13S1HG.05
+part_number: P.13S1HG.05
+description: 100G SFP-DD DR, 500 m, 1311 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP-DD
+attribute_data:
+  form_factor: SFP-DD
+  media: SMF
+  phy: 100GBASE-DR
+  data_rate: 100G
+  reach: 500.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.13S1HG.05 product page](https://www.flexoptix.net/en/p-13s1hg-05.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-dr

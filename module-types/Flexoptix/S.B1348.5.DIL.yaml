@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1348.5.DIL
+part_number: S.B1348.5.DIL
+description: 4G Fibre Channel SFP BiDi Industrial, 5 km, TX 1310 / RX 1550 nm, DDM, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 4G FC BiDi LX
+  data_rate: 4G
+  reach: 5000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.B1348.5.DIL product page](https://www.flexoptix.net/en/s-b1348-5-dil.html)'
+interfaces:
+  - name: '{module}'
+    type: 4gfc-sfp

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.B1696.20.AD
+part_number: P.B1696.20.AD
+description: 10G SFP+ BiDi LR, 20 km, TX 1270 / RX 1330 nm, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: 10GBASE-BR-U
+  data_rate: 10G
+  reach: 20000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix P.B1696.20.AD product page](https://www.flexoptix.net/en/p-b1696-20-ad.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-br-u

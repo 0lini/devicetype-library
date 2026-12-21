@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.164HG.30.E
+part_number: D.164HG.30.E
+description: 400G QSFP-DD ER4 Lite with dual CDR, 30 km, 1305-1311 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD
+attribute_data:
+  form_factor: QSFP-DD
+  media: SMF
+  phy: 400G ER4 Lite
+  data_rate: 400G
+  reach: 30000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix D.164HG.30.E product page](https://www.flexoptix.net/en/d-164hg-30-e.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-x-qsfpdd

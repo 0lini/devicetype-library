@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: T.C12.02.GI
+part_number: T.C12.02.GI
+description: 1000BASE-T Industrial Copper SFP, 100 m, RJ-45, Autoneg, NO RX_LOS, Preferred Master, SGMII, 12 Mbit/s - 1.25 Gbit/s
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: Copper
+  phy: 1000BASE-T
+  data_rate: 1G
+  reach: 100.0
+  connector_type: RJ-45
+comments: '[Flexoptix T.C12.02.GI product page](https://www.flexoptix.net/en/t-c12-02-gi.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-t

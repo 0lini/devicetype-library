@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1612.41.xD
+part_number: S.1612.41.xD
+description: 1G SFP CWDM ZX+, ~160 km / 41 dB, 1270 nm - 1610 nm, DDM, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1000BASE-CWDM
+  data_rate: 1G
+  reach: 160000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1612.41.xD product page](https://www.flexoptix.net/en/s-1612-41-xd.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-cwdm

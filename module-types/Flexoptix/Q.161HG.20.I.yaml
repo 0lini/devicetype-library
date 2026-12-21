@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.161HG.20.I
+part_number: Q.161HG.20.I
+description: 100G QSFP28 LR4 ext. Industrial with dual CDR, 20 km, 1296-1309 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 100G LR4 ext.
+  data_rate: 100G
+  reach: 20000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix Q.161HG.20.I product page](https://www.flexoptix.net/en/q-161hg-20-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

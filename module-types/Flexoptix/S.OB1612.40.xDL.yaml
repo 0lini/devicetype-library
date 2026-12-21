@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.OB1612.40.xDL
+part_number: S.OB1612.40.xDL
+description: 1G SFP CWDM microOTDR Extended, ~40 km / 21 dB, 1310 nm - 1550 nm, DDM, LC-Simplex
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1G microOTDR
+  data_rate: 1G
+  reach: 40000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.OB1612.40.xDL product page](https://www.flexoptix.net/en/s-ob1612-40-xdl.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

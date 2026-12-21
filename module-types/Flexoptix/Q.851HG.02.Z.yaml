@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.851HG.02.Z
+part_number: Q.851HG.02.Z
+description: 2x 50G QSFP28 SR2 with dual CDR, 100 m, 2x 850 nm, CS-Duplex, Multimode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: MMF
+  phy: 100G 2x SR2
+  data_rate: 100G
+  reach: 100.0
+  connector_type: 2x CS-Duplex/UPC
+comments: '[Flexoptix Q.851HG.02.Z product page](https://www.flexoptix.net/en/q-851hg-02-z.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

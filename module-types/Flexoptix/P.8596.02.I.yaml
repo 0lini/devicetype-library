@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.8596.02.I
+part_number: P.8596.02.I
+description: 10G SFP+ SR Industrial, 300 m, 850 nm, LC-Duplex, Multimode
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: MMF
+  phy: 10GBASE-SR
+  data_rate: 10G
+  reach: 300.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.8596.02.I product page](https://www.flexoptix.net/en/p-8596-02-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-sr

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.138HG.C.10.M
+part_number: O.138HG.C.10.M
+description: 800G Closed-Top OSFP112 PLR8 with dual CDR, 10 km, 8x 1310 nm, MTP/MPO-16 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP112
+attribute_data:
+  form_factor: OSFP112
+  media: SMF
+  phy: 800G PLR8
+  data_rate: 800G
+  reach: 10000.0
+  connector_type: MPO-16/APC
+comments: '[Flexoptix O.138HG.C.10.M product page](https://www.flexoptix.net/en/o-138hg-c-10-m.html)'
+interfaces:
+  - name: '{module}'
+    type: other

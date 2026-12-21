@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: C2.161HG.10
+part_number: C2.161HG.10
+description: 100G CFP2 LR4 with dual CDR, 10 km, 1296-1309 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - CFP2
+attribute_data:
+  form_factor: CFP2
+  media: SMF
+  phy: 100GBASE-LR4
+  data_rate: 100G
+  reach: 10000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix C2.161HG.10 product page](https://www.flexoptix.net/en/c2-161hg-10.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-lr4

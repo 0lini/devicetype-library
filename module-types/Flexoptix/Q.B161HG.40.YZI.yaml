@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.B161HG.40.YZI
+part_number: Q.B161HG.40.YZI
+description: 100G QSFP28 BiDi ER Industrial with dual CDR, 40 km, TX 1305 / RX 1309 nm, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 100G BiDi ER
+  data_rate: 100G
+  reach: 40000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix Q.B161HG.40.YZI product page](https://www.flexoptix.net/en/q-b161hg-40-yzi.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.CO168HG.11.yTN
+part_number: D.CO168HG.11.yTN
+description: 800G QSFP-DD Multirate High-power Coherent Tunable DWDM with FEC ZR/ZR+ with dual CDR, 480 km, C-Band, Tx 1dBm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD
+attribute_data:
+  form_factor: QSFP-DD
+  media: SMF
+  phy: 800G ZR/ZR+
+  data_rate: 800G
+  reach: 480000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix D.CO168HG.11.yTN product page](https://www.flexoptix.net/en/d-co168hg-11-ytn.html)'
+interfaces:
+  - name: '{module}'
+    type: 800gbase-x-qsfpdd

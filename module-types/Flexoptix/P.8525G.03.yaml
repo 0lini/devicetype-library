@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.8525G.03
+part_number: P.8525G.03
+description: 25G SFP28 eSR with dual CDR, 300 m, 850 nm, LC-Duplex, Multimode
+profile: Transceiver
+module_bay_types:
+  - SFP28
+attribute_data:
+  form_factor: SFP28
+  media: MMF
+  phy: 25G eSR
+  data_rate: 25G
+  reach: 300.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.8525G.03 product page](https://www.flexoptix.net/en/p-8525g-03.html)'
+interfaces:
+  - name: '{module}'
+    type: 25gbase-x-sfp28

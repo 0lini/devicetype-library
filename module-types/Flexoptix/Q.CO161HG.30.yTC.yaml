@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.CO161HG.30.yTC
+part_number: Q.CO161HG.30.yTC
+description: 100G QSFP28 High-power Coherent Tunable DWDM with FEC ZR+ with dual CDR, 120 km, C-Band, Tx 0dBm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 100G ZR+
+  data_rate: 100G
+  reach: 120000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix Q.CO161HG.30.yTC product page](https://www.flexoptix.net/en/q-co161hg-30-ytc.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

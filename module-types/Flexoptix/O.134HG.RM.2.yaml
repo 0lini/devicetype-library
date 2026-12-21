@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.134HG.RM.2
+part_number: O.134HG.RM.2
+description: 400G Flat-Top OSFP112 DR4+ with dual CDR, 2 km, 4x 1311 nm, MTP/MPO-8/12 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP112
+attribute_data:
+  form_factor: OSFP112
+  media: SMF
+  phy: 400G DR4+
+  data_rate: 400G
+  reach: 2000.0
+  connector_type: MPO-12/APC
+comments: '[Flexoptix O.134HG.RM.2 product page](https://www.flexoptix.net/en/o-134hg-rm-2.html)'
+interfaces:
+  - name: '{module}'
+    type: other

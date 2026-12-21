@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.134HG2.R.05
+part_number: O.134HG2.R.05
+description: 800G Flat-Top OSFP112 2x DR4 with dual CDR, 500 m, 8x 1311 nm, MTP/MPO-8/12 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP112
+attribute_data:
+  form_factor: OSFP112
+  media: SMF
+  phy: 800G 2x DR4
+  data_rate: 800G
+  reach: 500.0
+  connector_type: 2x MPO-12/APC
+comments: '[Flexoptix O.134HG2.R.05 product page](https://www.flexoptix.net/en/o-134hg2-r-05.html)'
+interfaces:
+  - name: '{module}'
+    type: other

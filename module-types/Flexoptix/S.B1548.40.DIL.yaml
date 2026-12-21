@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1548.40.DIL
+part_number: S.B1548.40.DIL
+description: 4G Fibre Channel SFP BiDi Industrial, 40 km, TX 1550 / RX 1310 nm, DDM, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: BiDi 4G FC LW
+  data_rate: 4G
+  reach: 40000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1548.40.DIL product page](https://www.flexoptix.net/en/s-b1548-40-dil.html)'
+interfaces:
+  - name: '{module}'
+    type: 4gfc-sfp

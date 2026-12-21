@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1332G.10.I
+part_number: P.1332G.10.I
+description: 32G Fibre Channel SFP28 Industrial with dual CDR, 10 km, 1310 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP28
+attribute_data:
+  form_factor: SFP28
+  media: SMF
+  phy: 32G FC LW
+  data_rate: 32G
+  reach: 10000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1332G.10.I product page](https://www.flexoptix.net/en/p-1332g-10-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 32gfc-sfp28

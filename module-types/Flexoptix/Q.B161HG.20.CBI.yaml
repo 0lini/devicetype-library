@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.B161HG.20.CBI
+part_number: Q.B161HG.20.CBI
+description: 100G QSFP28 BiDi LR Industrial with dual CDR, 20 km, TX 1311 / RX 1291 nm, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 100G BiDi LR
+  data_rate: 100G
+  reach: 20000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix Q.B161HG.20.CBI product page](https://www.flexoptix.net/en/q-b161hg-20-cbi.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

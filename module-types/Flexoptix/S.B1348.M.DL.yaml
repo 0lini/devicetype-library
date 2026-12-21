@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1348.M.DL
+part_number: S.B1348.M.DL
+description: 4G Fibre Channel SFP BiDi, 100 m, TX 1310 / RX 1550 nm, DDM, LC-Simplex, Multimode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: MMF
+  phy: BiDi 4G FC LW
+  data_rate: 4G
+  reach: 100.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1348.M.DL product page](https://www.flexoptix.net/en/s-b1348-m-dl.html)'
+interfaces:
+  - name: '{module}'
+    type: 4gfc-sfp

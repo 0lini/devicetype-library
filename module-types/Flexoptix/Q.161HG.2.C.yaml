@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.161HG.2.C
+part_number: Q.161HG.2.C
+description: 100G QSFP28 CWDM4 with dual CDR, 2 km, 1271-1331 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 100GBASE-CWDM4
+  data_rate: 100G
+  reach: 2000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix Q.161HG.2.C product page](https://www.flexoptix.net/en/q-161hg-2-c.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-cwdm4

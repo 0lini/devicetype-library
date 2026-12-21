@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1503.D.D
+part_number: S.1503.D.D
+description: 100M SFP ZX+, 200 km, 1550 nm, DDM, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 100M ZX+
+  data_rate: 100M
+  reach: 200000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1503.D.D product page](https://www.flexoptix.net/en/s-1503-d-d.html)'
+interfaces:
+  - name: '{module}'
+    type: 100base-x-sfp

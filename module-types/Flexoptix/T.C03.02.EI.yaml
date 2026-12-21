@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: T.C03.02.EI
+part_number: T.C03.02.EI
+description: 100BASE-TX Industrial Copper SFP, 100 m, RJ-45, Autoneg, RX_LOS, SERDES, 10 Mbit/s - 125 Mbit/s
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: Copper
+  phy: 100BASE-TX
+  data_rate: 100M
+  reach: 100.0
+  connector_type: RJ-45
+comments: '[Flexoptix T.C03.02.EI product page](https://www.flexoptix.net/en/t-c03-02-ei.html)'
+interfaces:
+  - name: '{module}'
+    type: 100base-tx

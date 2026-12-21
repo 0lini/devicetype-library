@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: T.C96.02.KF.I
+part_number: T.C96.02.KF.I
+description: 10GBASE-T Industrial Copper SFP+, 30 m, RJ-45, RX_LOS
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: Copper
+  phy: 10GBASE-T
+  data_rate: 10G
+  reach: 30.0
+  connector_type: RJ-45
+comments: '[Flexoptix T.C96.02.KF.I product page](https://www.flexoptix.net/en/t-c96-02-kf-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-t

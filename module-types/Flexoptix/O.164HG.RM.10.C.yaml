@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.164HG.RM.10.C
+part_number: O.164HG.RM.10.C
+description: 400G Flat-Top OSFP LR4 with dual CDR, 10 km, 1271-1331 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP
+attribute_data:
+  form_factor: OSFP
+  media: SMF
+  phy: 400GBASE-LR4
+  data_rate: 400G
+  reach: 10000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix O.164HG.RM.10.C product page](https://www.flexoptix.net/en/o-164hg-rm-10-c.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-lr4

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1612.20.CLDL
+part_number: S.B1612.20.CLDL
+description: 1G SFP BiDi LX, 20 km, TX 1310 / RX 1490 nm, DDM, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1G BiDi LX
+  data_rate: 1G
+  reach: 20000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1612.20.CLDL product page](https://www.flexoptix.net/en/s-b1612-20-cldl.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

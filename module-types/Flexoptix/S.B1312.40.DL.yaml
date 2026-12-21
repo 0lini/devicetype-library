@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1312.40.DL
+part_number: S.B1312.40.DL
+description: 1G SFP BiDi EX, 40 km, TX 1310 / RX 1550 nm, DDM, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1G BiDi EX
+  data_rate: 1G
+  reach: 40000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1312.40.DL product page](https://www.flexoptix.net/en/s-b1312-40-dl.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

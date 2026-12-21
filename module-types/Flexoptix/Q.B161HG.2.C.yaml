@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.B161HG.2.C
+part_number: Q.B161HG.2.C
+description: 100G QSFP28 BiDi CWDM4 with dual CDR, 2 km, LC-Simplex APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 100G BiDi CWDM4
+  data_rate: 100G
+  reach: 2000.0
+  connector_type: LC-Simplex/APC
+comments: '[Flexoptix Q.B161HG.2.C product page](https://www.flexoptix.net/en/q-b161hg-2-c.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-x-qsfp28

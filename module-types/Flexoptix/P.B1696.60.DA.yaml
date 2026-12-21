@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.B1696.60.DA
+part_number: P.B1696.60.DA
+description: 10G SFP+ BiDi ZR, 60 km, TX 1330 / RX 1270 nm, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: 10G BiDi ZR
+  data_rate: 10G
+  reach: 60000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix P.B1696.60.DA product page](https://www.flexoptix.net/en/p-b1696-60-da.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-sfpp

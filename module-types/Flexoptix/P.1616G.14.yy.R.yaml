@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1616G.14.yy.R
+part_number: P.1616G.14.yy.R
+description: 16G Fibre Channel SFP+, 100 GHz Grid - C-Band DWDM with dual CDR, 40 km / 14 dB, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: 16G FC LW
+  data_rate: 16G
+  reach: 40000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1616G.14.yy.R product page](https://www.flexoptix.net/en/p-1616g-14-yy-r.html)'
+interfaces:
+  - name: '{module}'
+    type: 16gfc-sfpp

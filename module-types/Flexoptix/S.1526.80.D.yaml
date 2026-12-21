@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1526.80.D
+part_number: S.1526.80.D
+description: 2.67G SFP STM-16, 80 km, 1550 nm, DDM, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: STM-16
+  data_rate: 2.67G
+  reach: 80000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1526.80.D product page](https://www.flexoptix.net/en/s-1526-80-d.html)'
+interfaces:
+  - name: '{module}'
+    type: sonet-oc48

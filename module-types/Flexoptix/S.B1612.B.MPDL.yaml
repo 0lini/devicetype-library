@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.B1612.B.MPDL
+part_number: S.B1612.B.MPDL
+description: 1G SFP BiDi ZX+, 120 km, TX 1510 / RX 1570 nm, DDM, LC-Simplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 1G BiDi ZX+
+  data_rate: 1G
+  reach: 120000.0
+  connector_type: LC-Simplex/UPC
+comments: '[Flexoptix S.B1612.B.MPDL product page](https://www.flexoptix.net/en/s-b1612-b-mpdl.html)'
+interfaces:
+  - name: '{module}'
+    type: 1000base-x-sfp

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.CO164HG.16.yTP
+part_number: D.CO164HG.16.yTP
+description: 400G QSFP-DD High-power Coherent Tunable DWDM with FEC ZR+ with dual CDR, 480 km*, C-Band, Tx 3dBm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD
+attribute_data:
+  form_factor: QSFP-DD
+  media: SMF
+  phy: 400G ZR+
+  data_rate: 400G
+  reach: 480000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix D.CO164HG.16.yTP product page](https://www.flexoptix.net/en/d-co164hg-16-ytp.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-x-qsfpdd

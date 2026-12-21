@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.L134HG2.C.05
+part_number: O.L134HG2.C.05
+description: 800G Closed-Top OSFP112 2x DR4 LPO, 500 m, 8x 1311 nm, MTP/MPO-8/12 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP112
+attribute_data:
+  form_factor: OSFP112
+  media: SMF
+  phy: 800G 2x DR4 LPO
+  data_rate: 800G
+  reach: 500.0
+  connector_type: 2x MPO-12/APC
+comments: '[Flexoptix O.L134HG2.C.05 product page](https://www.flexoptix.net/en/o-l134hg2-c-05.html)'
+interfaces:
+  - name: '{module}'
+    type: other

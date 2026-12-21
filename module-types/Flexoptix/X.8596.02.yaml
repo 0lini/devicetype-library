@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: X.8596.02
+part_number: X.8596.02
+description: 10G XFP SR with dual CDR, 300 m, 850 nm, LC-Duplex, Multimode
+profile: Transceiver
+module_bay_types:
+  - XFP
+attribute_data:
+  form_factor: XFP
+  media: MMF
+  phy: 10GBASE-SR
+  data_rate: 10G
+  reach: 300.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix X.8596.02 product page](https://www.flexoptix.net/en/x-8596-02.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-sr

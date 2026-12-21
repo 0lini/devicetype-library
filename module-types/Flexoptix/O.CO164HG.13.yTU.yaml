@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.CO164HG.13.yTU
+part_number: O.CO164HG.13.yTU
+description: 400G Closed-Top OSFP High-power Coherent Tunable DWDM with FEC ZR++ with dual CDR, 2,400 km, C-Band, Tx 1dBm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP
+attribute_data:
+  form_factor: OSFP
+  media: SMF
+  phy: 400G ZR++
+  data_rate: 400G
+  reach: 2400000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix O.CO164HG.13.yTU product page](https://www.flexoptix.net/en/o-co164hg-13-ytu.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-x-osfp

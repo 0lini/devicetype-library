@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.161HG2.2.C
+part_number: D.161HG2.2.C
+description: 200G QSFP-DD 2x CWDM4 with dual CDR, 2 km, 1270-1330 nm, CS-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD
+attribute_data:
+  form_factor: QSFP-DD
+  media: SMF
+  phy: 200G 2x CWDM4
+  data_rate: 200G
+  reach: 2000.0
+  connector_type: 2x CS-Duplex/UPC
+comments: '[Flexoptix D.161HG2.2.C product page](https://www.flexoptix.net/en/d-161hg2-2-c.html)'
+interfaces:
+  - name: '{module}'
+    type: 200gbase-x-qsfpdd

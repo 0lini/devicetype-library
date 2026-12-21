@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.138HG.RP.05
+part_number: O.138HG.RP.05
+description: 800G Flat-Top OSFP224 DR4 with dual CDR, 500 m, 4x 1311 nm, MTP/MPO-8/12 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP224
+attribute_data:
+  form_factor: OSFP224
+  media: SMF
+  phy: 800G DR4
+  data_rate: 800G
+  reach: 500.0
+  connector_type: MPO-12/APC
+comments: '[Flexoptix O.138HG.RP.05 product page](https://www.flexoptix.net/en/o-138hg-rp-05.html)'
+interfaces:
+  - name: '{module}'
+    type: other

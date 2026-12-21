@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: X.1696.23.xT
+part_number: X.1696.23.xT
+description: 10G XFP Tunable DWDM ZR with dual CDR, 80 km, 97 Channels, 50GHz Grid, C-Band, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - XFP
+attribute_data:
+  form_factor: XFP
+  media: SMF
+  phy: 10G ZR
+  data_rate: 10G
+  reach: 80000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix X.1696.23.xT product page](https://www.flexoptix.net/en/x-1696-23-xt.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-xfp

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.852HG.01.MP
+part_number: D.852HG.01.MP
+description: 200G QSFP-DD SR8 with dual CDR, 100 m, 8x 850 nm, MTP/MPO-16 APC, Multimode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD
+attribute_data:
+  form_factor: QSFP-DD
+  media: MMF
+  phy: 200G SR8
+  data_rate: 200G
+  reach: 100.0
+  connector_type: MPO-16/APC
+comments: '[Flexoptix D.852HG.01.MP product page](https://www.flexoptix.net/en/d-852hg-01-mp.html)'
+interfaces:
+  - name: '{module}'
+    type: 200gbase-x-qsfpdd

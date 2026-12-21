@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.134HG.10
+part_number: Q.134HG.10
+description: 400G QSFP112 PLR4 with dual CDR, 10 km, 4x 1310 nm, MTP/MPO-8/12 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP112
+attribute_data:
+  form_factor: QSFP112
+  media: SMF
+  phy: 400G PLR4
+  data_rate: 400G
+  reach: 10000.0
+  connector_type: MPO-12/APC
+comments: '[Flexoptix Q.134HG.10 product page](https://www.flexoptix.net/en/q-134hg-10.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-x-qsfp112

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.13S1HG.05
+part_number: Q.13S1HG.05
+description: 100G QSFP28 DR with dual CDR, 500 m, 1311 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP28
+attribute_data:
+  form_factor: QSFP28
+  media: SMF
+  phy: 100GBASE-DR
+  data_rate: 100G
+  reach: 500.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix Q.13S1HG.05 product page](https://www.flexoptix.net/en/q-13s1hg-05.html)'
+interfaces:
+  - name: '{module}'
+    type: 100gbase-dr

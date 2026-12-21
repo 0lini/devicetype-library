@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1660.14.xPS
+part_number: P.1660.14.xPS
+description: 6G SDI Video SFP+ CWDM, ~40 km / 17 dB, 1270 nm - 1610 nm, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: CWDM 6G SDI
+  data_rate: 6G
+  reach: 40000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1660.14.xPS product page](https://www.flexoptix.net/en/p-1660-14-xps.html)'
+interfaces:
+  - name: '{module}'
+    type: other

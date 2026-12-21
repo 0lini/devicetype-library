@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: O.164HG2.C.10.C
+part_number: O.164HG2.C.10.C
+description: 800G Closed-Top OSFP112 2x LR4 with dual CDR, 10 km, 1272-1332 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - OSFP112
+attribute_data:
+  form_factor: OSFP112
+  media: SMF
+  phy: 800G 2x LR4
+  data_rate: 800G
+  reach: 10000.0
+  connector_type: 2x LC-Duplex/PC
+comments: '[Flexoptix O.164HG2.C.10.C product page](https://www.flexoptix.net/en/o-164hg2-c-10-c.html)'
+interfaces:
+  - name: '{module}'
+    type: other

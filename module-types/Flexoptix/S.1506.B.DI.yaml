@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1506.B.DI
+part_number: S.1506.B.DI
+description: 622M SFP STM-4 Industrial, 120 km, 1550 nm, DDM, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: STM-4
+  data_rate: 622M
+  reach: 120000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1506.B.DI product page](https://www.flexoptix.net/en/s-1506-b-di.html)'
+interfaces:
+  - name: '{module}'
+    type: sonet-oc12

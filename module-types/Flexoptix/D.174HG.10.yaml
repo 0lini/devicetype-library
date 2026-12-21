@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.174HG.10
+part_number: D.174HG.10
+description: 400G QSFP-DD LR8 with dual CDR, 10 km, 1274-1309 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD
+attribute_data:
+  form_factor: QSFP-DD
+  media: SMF
+  phy: 400GBASE-LR8
+  data_rate: 400G
+  reach: 10000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix D.174HG.10 product page](https://www.flexoptix.net/en/d-174hg-10.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-lr8

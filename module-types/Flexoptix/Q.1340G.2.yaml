@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: Q.1340G.2
+part_number: Q.1340G.2
+description: 40G QSFP+ PIR4, 1.4 km, 4x 1310 nm, MTP/MPO-8/12 APC, Singlemode
+profile: Transceiver
+module_bay_types:
+  - QSFP+
+attribute_data:
+  form_factor: QSFP+
+  media: SMF
+  phy: 40G PIR4
+  data_rate: 40G
+  reach: 1400.0
+  connector_type: MPO-12/APC
+comments: '[Flexoptix Q.1340G.2 product page](https://www.flexoptix.net/en/q-1340g-2.html)'
+interfaces:
+  - name: '{module}'
+    type: 40gbase-x-qsfpp

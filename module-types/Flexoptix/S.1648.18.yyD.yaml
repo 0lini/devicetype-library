@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: S.1648.18.yyD
+part_number: S.1648.18.yyD
+description: 4G Fibre Channel SFP, 100 GHz Grid - C-Band DWDM, 40 km / 18 dB, DDM, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP
+attribute_data:
+  form_factor: SFP
+  media: SMF
+  phy: 4G FC LW
+  data_rate: 4G
+  reach: 40000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix S.1648.18.yyD product page](https://www.flexoptix.net/en/s-1648-18-yyd.html)'
+interfaces:
+  - name: '{module}'
+    type: 4gfc-sfp

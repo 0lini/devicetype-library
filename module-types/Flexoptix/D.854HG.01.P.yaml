@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: D.854HG.01.P
+part_number: D.854HG.01.P
+description: 400G QSFP-DD SR4 with dual CDR, 100 m, 4x 850 nm, MTP/MPO-8/12 APC, Multimode
+profile: Transceiver
+module_bay_types:
+  - QSFP-DD
+attribute_data:
+  form_factor: QSFP-DD
+  media: MMF
+  phy: 400GBASE-SR4
+  data_rate: 400G
+  reach: 100.0
+  connector_type: MPO-12/APC
+comments: '[Flexoptix D.854HG.01.P product page](https://www.flexoptix.net/en/d-854hg-01-p.html)'
+interfaces:
+  - name: '{module}'
+    type: 400gbase-sr4

@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1325G.80.I
+part_number: P.1325G.80.I
+description: 25G SFP28 ZR Industrial with dual CDR, 80 km, 1300 nm, LC-Duplex, Singlemode
+profile: Transceiver
+module_bay_types:
+  - SFP28
+attribute_data:
+  form_factor: SFP28
+  media: SMF
+  phy: 25G ZR
+  data_rate: 25G
+  reach: 80000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1325G.80.I product page](https://www.flexoptix.net/en/p-1325g-80-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 25gbase-x-sfp28

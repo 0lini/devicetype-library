@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: T.C96.02.KMF
+part_number: T.C96.02.KMF
+description: 10GBASE-T Copper SFP+, 30 m, RJ-45, RX_LOS, 1.25 Gbit/s - 10.312 Gbit/s
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: Copper
+  phy: 10GBASE-T
+  data_rate: 10G
+  reach: 30.0
+  connector_type: RJ-45
+comments: '[Flexoptix T.C96.02.KMF product page](https://www.flexoptix.net/en/t-c96-02-kmf.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-t

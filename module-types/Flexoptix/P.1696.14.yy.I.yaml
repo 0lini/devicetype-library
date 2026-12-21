@@ -1,0 +1,19 @@
+---
+manufacturer: Flexoptix
+model: P.1696.14.yy.I
+part_number: P.1696.14.yy.I
+description: 10G SFP+, 100 GHz Grid - C-Band DWDM ER Industrial, 40 km / 14 dB, LC-Duplex
+profile: Transceiver
+module_bay_types:
+  - SFP+
+attribute_data:
+  form_factor: SFP+
+  media: SMF
+  phy: 10G DWDM ER
+  data_rate: 10G
+  reach: 40000.0
+  connector_type: LC-Duplex/PC
+comments: '[Flexoptix P.1696.14.yy.I product page](https://www.flexoptix.net/en/p-1696-14-yy-i.html)'
+interfaces:
+  - name: '{module}'
+    type: 10gbase-x-sfpp
